@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4eb">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:title" content="Новогодний стол на девятерых">
+  <meta property="og:description" content="Что заказать, что взять в SPAR и как накрыть стол 31 декабря.">
+  <title>Новогодний стол</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="hero__intro">
+        <p class="meta"><span>31 декабря, 19:00–03:00</span><span>9 человек</span></p>
+        <h1>Новогодний<br>стол</h1>
+      </div>
+      <div class="hero__visual" aria-hidden="true"></div>
+    </header>
+    <nav class="quick-links" aria-label="Разделы">
+      <a href="#delivery-title">Заказ</a>
+      <a href="#shopping-title">SPAR</a>
+      <a href="#table-title">Подача</a>
+      <a href="#options-title">По желанию</a>
+    </nav>
+
+    <section class="section section--delivery" aria-labelledby="delivery-title">
+      <div class="section__head"><h2 id="delivery-title">Заказать</h2><p class="item__detail">Утром проверить слоты</p></div>
+      <div class="delivery">
+        <a class="order" href="https://okinavakazan.ru/product/set-bigset-new" target="_blank" rel="noopener noreferrer">
+          <span class="media">
+            <span class="photo photo--rolls" aria-hidden="true"></span>
+          </span>
+          <div class="order__copy">
+            <h3>Роллы</h3>
+            <span class="amount">≈ 96 кусочков</span>
+            <span class="item__detail">"БигСет", 12 видов</span>
+            <span class="item__detail">9 пар палочек и соусы</span>
+            <span class="item__detail">К 18:30–19:00</span>
+            <p class="order__vendor">Меню "Окинавы"</p>
+          </div>
+        </a>
+        <a class="order" href="https://dodopizza.ru/kazan" target="_blank" rel="noopener noreferrer">
+          <span class="media">
+            <span class="photo photo--pizza" aria-hidden="true"></span>
+          </span>
+          <div class="order__copy">
+            <h3>Пицца</h3>
+            <span class="amount">4 × 30 см</span>
+            <span class="item__detail">2 пепперони, сырная, с курицей</span>
+            <span class="item__detail">К 17:30</span>
+            <p class="order__vendor">Меню "Додо"</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="shopping-title">
+      <div class="section__head">
+        <h2 id="shopping-title">Купить в SPAR</h2>
+        <div class="tracking">
+          <output id="shopping-count" aria-live="polite">0 из 11 куплено</output>
+          <label class="shopping-filter">
+            <input type="checkbox" id="shopping-filter" aria-controls="shopping"> Осталось купить
+          </label>
+        </div>
+      </div>
+      <div class="shopping" id="shopping">
+        <p class="shopping__finished" id="shopping-finished" role="status" hidden>Всё куплено</p>
+        <section class="group group--food" aria-labelledby="food-title">
+          <h3 id="food-title">Салаты и нарезки</h3>
+          <div class="group__items">
+        <label class="item">
+          <span class="media">
+            <span class="photo photo--olivier" aria-hidden="true"></span>
+          </span>
+          <span class="item__copy"><strong>Оливье</strong><span class="amount">1 кг</span></span>
+          <input class="item__check" type="checkbox" value="olivier">
+        </label>
+        <label class="item">
+          <span class="media">
+            <span class="photo photo--shuba" aria-hidden="true"></span>
+          </span>
+          <span class="item__copy"><strong>Шуба</strong><span class="amount">1 кг</span></span>
+          <input class="item__check" type="checkbox" value="shuba">
+        </label>
+        <label class="item">
+          <span class="media">
+            <span class="photo photo--meat" aria-hidden="true"></span>
+          </span>
+          <span class="item__copy"><strong>Мясная нарезка</strong><span class="amount">750 г</span><span class="item__detail">5 × 150 г. Салями, сервелат, индейка</span></span>
+          <input class="item__check" type="checkbox" value="meat">
+        </label>
+        <label class="item">
+          <span class="media">
+            <span class="photo photo--cheese" aria-hidden="true"></span>
+          </span>
+          <span class="item__copy"><strong>Сырная нарезка</strong><span class="amount">450 г</span><span class="item__detail">Бри, маасдам, чеддер</span></span>
+          <input class="item__check" type="checkbox" value="cheese">
+        </label>
+          </div>
+          <p class="hint">Уточнить у Артура, какой салат он везёт. Всего нужно 2 кг.</p>
+        </section>
+        <section class="group group--drinks" aria-labelledby="drinks-title">
+          <h3 id="drinks-title">Напитки</h3>
+          <div class="group__items">
+        <label class="item">
+          <span class="media">
+            <span class="photo photo--juice" aria-hidden="true"></span>
+          </span>
+          <span class="item__copy"><strong>Соки</strong><span class="amount">5 л</span><span class="item__detail">Яблоко 2, апельсин 2, вишня 1</span></span>
+          <input class="item__check" type="checkbox" value="juice">
+        </label>
+        <label class="item">
+          <span class="media">
+            <span class="photo photo--water" aria-hidden="true"></span>
+          </span>
+          <span class="item__copy"><strong>Вода</strong><span class="amount">6 л</span><span class="item__detail">3 без газа, 1 с газом по 1.5 л</span></span>
+          <input class="item__check" type="checkbox" value="water">
+        </label>
+        <label class="item">
+          <span class="media">
+            <span class="photo photo--sprite" aria-hidden="true"></span>
+          </span>
+          <span class="item__copy"><strong>Спрайт</strong><span class="amount">2 л</span></span>
+          <input class="item__check" type="checkbox" value="sprite">
+        </label>
+        <label class="item">
+          <span class="media">
+            <span class="photo photo--cola" aria-hidden="true"></span>
+          </span>
+          <span class="item__copy"><strong>Кола</strong><span class="amount">2 л</span></span>
+          <input class="item__check" type="checkbox" value="cola">
+        </label>
+        <label class="item">
+          <span class="media">
+            <span class="photo photo--sparkling" aria-hidden="true"></span>
+          </span>
+          <span class="item__copy"><strong>Игристое</strong><span class="amount">1 бутылка</span><span class="item__detail">0.75 л</span></span>
+          <input class="item__check" type="checkbox" value="sparkling">
+        </label>
+          </div>
+        </section>
+        <section class="group group--sweets" aria-labelledby="sweets-title">
+          <h3 id="sweets-title">Фрукты и сладкое</h3>
+          <div class="group__items">
+        <label class="item">
+          <span class="media">
+            <span class="photo photo--mandarins" aria-hidden="true"></span>
+          </span>
+          <span class="item__copy"><strong>Мандарины</strong><span class="amount">1–1.5 кг</span></span>
+          <input class="item__check" type="checkbox" value="mandarins">
+        </label>
+        <label class="item">
+          <span class="media">
+            <span class="photo photo--dessert" aria-hidden="true"></span>
+          </span>
+          <span class="item__copy"><strong>Мини-пирожные</strong><span class="amount">9 шт.</span><span class="item__detail">Или торт 800–900 г</span></span>
+          <input class="item__check" type="checkbox" value="dessert">
+        </label>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="table-title">
+      <div class="section__head"><h2 id="table-title">Подача</h2></div>
+      <div class="waves">
+        <article class="wave">
+          <div class="media wave__room"></div>
+          <div class="wave__copy">
+            <time class="wave__time" datetime="19:00">19:00</time>
+            <h3>Ужин</h3>
+            <p class="wave__details">3 пиццы, роллы, по 500 г салатов, половина нарезок</p>
+          </div>
+        </article>
+        <article class="wave">
+          <div class="media">
+            <span class="photo photo--toast" aria-hidden="true"></span>
+          </div>
+          <div class="wave__copy">
+            <time class="wave__time" datetime="00:00">00:00</time>
+            <h3>Тост</h3>
+            <p class="wave__details">Игристое, мандарины</p>
+          </div>
+        </article>
+        <article class="wave">
+          <div class="media">
+            <span class="photo photo--late" aria-hidden="true"></span>
+          </div>
+          <div class="wave__copy">
+            <span class="wave__time">После 00:00</span>
+            <h3>Вторая подача</h3>
+            <p class="wave__details">4-я пицца, остальное из холодильника, десерт к чаю</p>
+          </div>
+        </article>
+      </div>
+      <details class="room">
+        <summary>Кухня Нияза и рассадка</summary>
+        <figure>
+          <div class="room__photo" role="img" aria-label="Расстановка на кухне Нияза со столом-книжкой поперёк кадра"></div>
+          <figcaption class="hint">3 на диване, 4 напротив, 2 с торцов.</figcaption>
+        </figure>
+      </details>
+      <div class="prep" aria-label="Подготовить к ужину">
+        <span><strong>6</strong> стульев и диван</span>
+        <span><strong>9</strong> комплектов посуды</span>
+        <span><strong>2</strong> ложки для салатов</span>
+        <span>Салфетки</span>
+      </div>
+      <div class="notes" aria-label="Кто что приносит">
+        <span><strong>Денис</strong> – хлеб</span>
+        <span><strong>Сончес</strong> – настойки, если готовы</span>
+      </div>
+    </section>
+
+    <section class="section optional" aria-labelledby="options-title">
+      <div class="section__head"><h2 id="options-title">По желанию</h2></div>
+      <div class="ideas">
+        <article class="idea">
+          <div class="media"><span class="photo photo--greek" aria-hidden="true"></span></div>
+          <div class="item__copy">
+            <strong>Греческий салат</strong>
+            <span class="amount">600 г</span>
+            <span class="item__detail">Готовый, 3 × 200 г</span>
+          </div>
+        </article>
+        <article class="idea">
+          <div class="media">
+            <span class="photo photo--vegetables" aria-hidden="true"></span>
+          </div>
+          <h3 class="item__copy"><strong>Огурцы и черри</strong><span class="amount">600 г</span></h3>
+        </article>
+        <article class="idea">
+          <div class="media">
+            <span class="photo photo--pickles" aria-hidden="true"></span>
+          </div>
+          <h3 class="item__copy"><strong>Корнишоны</strong><span class="amount">1 банка</span></h3>
+        </article>
+        <article class="idea">
+          <div class="media">
+            <span class="photo photo--caviar" aria-hidden="true"></span>
+          </div>
+          <h3 class="item__copy"><strong>Икра для тостов</strong><span class="amount">90–100 г</span></h3>
+        </article>
+      </div>
+    </section>
+  </main>
+  <script>
+const shopping = document.getElementById("shopping");
+const items = Array.from(shopping.querySelectorAll('input[type="checkbox"]'));
+const count = document.getElementById("shopping-count");
+const filter = document.getElementById("shopping-filter");
+const finished = document.getElementById("shopping-finished");
+const storageKey = "new-year-2027-shopping";
+
+function showProgress() {
+  const checked = items.filter((item) => item.checked);
+  count.textContent = `${checked.length} из ${items.length} куплено`;
+  shopping.toggleAttribute("data-pending", filter.checked);
+  finished.hidden = !filter.checked || checked.length !== items.length;
+  return checked.map((item) => item.value);
+}
+
+try {
+  const saved = JSON.parse(localStorage.getItem(storageKey));
+  if (Array.isArray(saved)) {
+    for (const item of items) {
+      item.checked = saved.includes(item.value);
+    }
+  }
+} catch {
+  // Список работает и при недоступном хранилище.
+}
+
+showProgress();
+
+filter.addEventListener("change", showProgress);
+
+shopping.addEventListener("change", () => {
+  const checked = showProgress();
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(checked));
+  } catch {
+    // Галочки остаются на текущей странице.
+  }
+});
+</script>
+</body>
+</html>
