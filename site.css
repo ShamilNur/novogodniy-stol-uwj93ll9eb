@@ -429,6 +429,39 @@ h2 {
 .rolls__link:focus-visible, .menu-photos__item:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
 .rolls__extras { padding-top: 8px; border-top: 1px solid var(--line); }
 
+.spar {
+  display: grid;
+  gap: 10px;
+  padding: 14px;
+  border-radius: 11px;
+  background: var(--card);
+}
+
+.spar__groups {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 8px;
+}
+
+.spar__personal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  padding: 9px 10px;
+  border-radius: 8px;
+  background: #f2e8da;
+  font-size: var(--text-body);
+}
+
+.spar__personal .amount { margin-left: auto; }
+.spar__remaining { padding: 0 12px 12px; }
+
+@media (max-width: 700px) {
+  .spar__groups { grid-template-columns: 1fr; }
+}
+
 @media (max-width: 490px) {
   .rolls__body, .pizza { gap: 9px; padding: 11px; }
   .rolls__orders { grid-template-columns: 1fr; }

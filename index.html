@@ -8,7 +8,7 @@
   <meta property="og:title" content="Новогодний стол на девятерых">
   <meta property="og:description" content="Доставка пиццы, самовывоз роллов и покупки в SPAR на 31 декабря.">
   <title>Новогодний стол</title>
-  <link rel="stylesheet" href="site.css?v=menu-photos">
+  <link rel="stylesheet" href="site.css?v=spar-check">
 </head>
 <body>
   <main class="page">
@@ -137,110 +137,80 @@
 
     <section class="section" aria-labelledby="shopping-title">
       <div class="section__head">
-        <h2 id="shopping-title">Купить в SPAR</h2>
-        <div class="tracking">
-          <output id="shopping-count" aria-live="polite">0 из 11 куплено</output>
-          <label class="shopping-filter">
-            <input type="checkbox" id="shopping-filter" aria-controls="shopping"> Осталось купить
-          </label>
+        <h2 id="shopping-title">Купили в SPAR</h2>
+        <p class="tracking">Чек 7 555.54 ₽, скидка 250 ₽</p>
+      </div>
+      <article class="spar" aria-label="Покупки на общий стол">
+        <div class="meal-head">
+          <h3>Общие покупки в SPAR</h3>
+          <p class="meal-total">7 425.64 ₽</p>
         </div>
-      </div>
-      <div class="shopping" id="shopping">
-        <p class="shopping__finished" id="shopping-finished" role="status" hidden>Всё куплено</p>
-        <section class="group group--food" aria-labelledby="food-title">
-          <h3 id="food-title">Салаты и нарезки</h3>
-          <div class="group__items">
-        <label class="item">
-          <span class="media">
-            <span class="photo photo--olivier" aria-hidden="true"></span>
-          </span>
-          <span class="item__copy"><strong>Оливье</strong><span class="amount">1 кг</span></span>
-          <input class="item__check" type="checkbox" value="olivier">
-        </label>
-        <label class="item">
-          <span class="media">
-            <span class="photo photo--shuba" aria-hidden="true"></span>
-          </span>
-          <span class="item__copy"><strong>Шуба</strong><span class="amount">1 кг</span></span>
-          <input class="item__check" type="checkbox" value="shuba">
-        </label>
-        <label class="item">
-          <span class="media">
-            <span class="photo photo--meat" aria-hidden="true"></span>
-          </span>
-          <span class="item__copy"><strong>Мясная нарезка</strong><span class="amount">750 г</span><span class="item__detail">5 × 150 г. Салями, сервелат, индейка</span></span>
-          <input class="item__check" type="checkbox" value="meat">
-        </label>
-        <label class="item">
-          <span class="media">
-            <span class="photo photo--cheese" aria-hidden="true"></span>
-          </span>
-          <span class="item__copy"><strong>Сырная нарезка</strong><span class="amount">450 г</span><span class="item__detail">Бри, маасдам, чеддер</span></span>
-          <input class="item__check" type="checkbox" value="cheese">
-        </label>
+        <div class="spar__groups">
+          <section class="rolls__order" aria-labelledby="spar-salads">
+            <h4 id="spar-salads">4 салата <span>3.756 кг</span></h4>
+            <ul>
+              <li>Сельдь под шубой <span>1.410 кг</span></li>
+              <li>Виноградный <span>1.046 кг</span></li>
+              <li>Крабовый <span>664 г</span></li>
+              <li>«Гнездо глухаря» с курицей <span>636 г</span></li>
+            </ul>
+          </section>
+          <section class="rolls__order" aria-labelledby="spar-snacks">
+            <h4 id="spar-snacks">Нарезки и закуски</h4>
+            <ul>
+              <li>Колбаса, классическая и ассорти <span>2 уп.</span></li>
+              <li>Сыр, «Топлёное молочко» и «Охотничий» <span>618 г</span></li>
+              <li>Французские багеты <span>2 × 230 г</span></li>
+              <li>Lay’s, краб и лосось <span>2 уп.</span></li>
+              <li>Мандарины <span>944 г</span></li>
+            </ul>
+          </section>
+          <section class="rolls__order" aria-labelledby="spar-drinks">
+            <h4 id="spar-drinks">Напитки</h4>
+            <ul>
+              <li>«Добрый», яблоко и ананас-яблоко <span>2 уп.</span></li>
+              <li>Кола Evervess <span>2 бут.</span></li>
+              <li>«Добрый Лимон-лайм» <span>1.5 л</span></li>
+              <li>Игристое «Шато Тамань» <span>3 бут.</span></li>
+            </ul>
+          </section>
+        </div>
+        <p class="item__detail">В общих покупках также 3 пакета за 32.97 ₽.</p>
+        <div class="spar__personal">
+          <strong>Пиво только для Диниса</strong>
+          <span class="item__detail">Hoegaarden «Грейпфрут»</span>
+          <span class="amount">129.90 ₽ отдельно</span>
+        </div>
+        <p class="item__detail">SPAR, роллы и пицца вместе – <strong>17 944.64 ₽</strong> на общий стол.</p>
+      </article>
+      <details class="room">
+        <summary>Проверить воду и десерт</summary>
+        <div class="spar__remaining">
+          <div class="tracking">
+            <output id="shopping-count" aria-live="polite">0 из 2 отмечено</output>
+            <label class="shopping-filter">
+              <input type="checkbox" id="shopping-filter" aria-controls="shopping"> Только неотмеченное
+            </label>
           </div>
-          <p class="hint">Оливье и шуба – ориентир 1 198 ₽ за 2 кг по каталогу. Салат от Артура вычесть из покупки.</p>
-        </section>
-        <section class="group group--drinks" aria-labelledby="drinks-title">
-          <h3 id="drinks-title">Напитки</h3>
-          <div class="group__items">
-        <label class="item">
-          <span class="media">
-            <span class="photo photo--juice" aria-hidden="true"></span>
-          </span>
-          <span class="item__copy"><strong>Соки</strong><span class="amount">5 л</span><span class="item__detail">Яблоко 2, апельсин 2, вишня 1</span></span>
-          <input class="item__check" type="checkbox" value="juice">
-        </label>
-        <label class="item">
-          <span class="media">
-            <span class="photo photo--water" aria-hidden="true"></span>
-          </span>
-          <span class="item__copy"><strong>Вода</strong><span class="amount">6 л</span><span class="item__detail">3 без газа, 1 с газом по 1.5 л</span></span>
-          <input class="item__check" type="checkbox" value="water">
-        </label>
-        <label class="item">
-          <span class="media">
-            <span class="photo photo--sprite" aria-hidden="true"></span>
-          </span>
-          <span class="item__copy"><strong>Спрайт</strong><span class="amount">2 л</span></span>
-          <input class="item__check" type="checkbox" value="sprite">
-        </label>
-        <label class="item">
-          <span class="media">
-            <span class="photo photo--cola" aria-hidden="true"></span>
-          </span>
-          <span class="item__copy"><strong>Кола</strong><span class="amount">2 л</span></span>
-          <input class="item__check" type="checkbox" value="cola">
-        </label>
-        <label class="item">
-          <span class="media">
-            <span class="photo photo--sparkling" aria-hidden="true"></span>
-          </span>
-          <span class="item__copy"><strong>Игристое</strong><span class="amount">1 бутылка</span><span class="item__detail">0.75 л</span></span>
-          <input class="item__check" type="checkbox" value="sparkling">
-        </label>
+          <div class="shopping" id="shopping">
+            <p class="shopping__finished" id="shopping-finished" role="status" hidden>Всё отмечено</p>
+            <div class="group group--sweets">
+              <div class="group__items">
+                <label class="item">
+                  <span class="media"><span class="photo photo--water" aria-hidden="true"></span></span>
+                  <span class="item__copy"><strong>Вода</strong><span class="amount">6 л</span><span class="item__detail">Проверить запас дома</span></span>
+                  <input class="item__check" type="checkbox" value="water">
+                </label>
+                <label class="item">
+                  <span class="media"><span class="photo photo--dessert" aria-hidden="true"></span></span>
+                  <span class="item__copy"><strong>Десерт к чаю</strong><span class="item__detail">По желанию</span></span>
+                  <input class="item__check" type="checkbox" value="dessert">
+                </label>
+              </div>
+            </div>
           </div>
-        </section>
-        <section class="group group--sweets" aria-labelledby="sweets-title">
-          <h3 id="sweets-title">Фрукты и сладкое</h3>
-          <div class="group__items">
-        <label class="item">
-          <span class="media">
-            <span class="photo photo--mandarins" aria-hidden="true"></span>
-          </span>
-          <span class="item__copy"><strong>Мандарины</strong><span class="amount">1–1.5 кг</span></span>
-          <input class="item__check" type="checkbox" value="mandarins">
-        </label>
-        <label class="item">
-          <span class="media">
-            <span class="photo photo--dessert" aria-hidden="true"></span>
-          </span>
-          <span class="item__copy"><strong>Мини-пирожные</strong><span class="amount">9 шт.</span><span class="item__detail">Или торт 800–900 г</span></span>
-          <input class="item__check" type="checkbox" value="dessert">
-        </label>
-          </div>
-        </section>
-      </div>
+        </div>
+      </details>
     </section>
 
     <section class="section" aria-labelledby="table-title">
@@ -251,7 +221,7 @@
           <div class="wave__copy">
             <time class="wave__time" datetime="19:00">19:00</time>
             <h3>Ужин</h3>
-            <p class="wave__details">2 пиццы, роллы, по 500 г салатов, половина нарезок</p>
+            <p class="wave__details">2 пиццы, роллы, 4 салата, половина нарезок и багеты</p>
           </div>
         </article>
         <article class="wave">
@@ -271,7 +241,7 @@
           <div class="wave__copy">
             <span class="wave__time">После 00:00</span>
             <h3>Вторая подача</h3>
-            <p class="wave__details">3-я пицца, остальное из холодильника, десерт к чаю</p>
+            <p class="wave__details">3-я пицца, салаты и нарезки из холодильника, десерт по желанию</p>
           </div>
         </article>
       </div>
@@ -285,11 +255,10 @@
       <div class="prep" aria-label="Подготовить к ужину">
         <span><strong>6</strong> стульев и диван</span>
         <span><strong>9</strong> комплектов посуды</span>
-        <span><strong>2</strong> ложки для салатов</span>
+        <span><strong>4</strong> ложки для салатов</span>
         <span>Салфетки</span>
       </div>
       <div class="notes" aria-label="Кто что приносит">
-        <span><strong>Денис</strong> – хлеб</span>
         <span><strong>Сончес</strong> – настойки, если готовы</span>
       </div>
     </section>
@@ -302,7 +271,7 @@
           <div class="item__copy">
             <strong>Греческий салат</strong>
             <span class="amount">600 г</span>
-            <span class="item__detail">Готовый, 3 × 200 г. Можно взять вместо части шубы и оливье</span>
+            <span class="item__detail">Готовый, 3 × 200 г</span>
           </div>
         </article>
         <article class="idea">
@@ -336,7 +305,7 @@ const storageKey = "new-year-2027-shopping";
 
 function showProgress() {
   const checked = items.filter((item) => item.checked);
-  count.textContent = `${checked.length} из ${items.length} куплено`;
+  count.textContent = `${checked.length} из ${items.length} отмечено`;
   shopping.toggleAttribute("data-pending", filter.checked);
   finished.hidden = !filter.checked || checked.length !== items.length;
   return checked.map((item) => item.value);
