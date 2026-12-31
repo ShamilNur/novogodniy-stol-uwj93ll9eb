@@ -6,9 +6,9 @@
   <meta name="theme-color" content="#f4f7f4">
   <meta name="robots" content="noindex, nofollow">
   <meta property="og:title" content="Новогодний стол на девятерых">
-  <meta property="og:description" content="Что заказать, что взять в SPAR и как накрыть стол 31 декабря.">
+  <meta property="og:description" content="Самовывоз роллов, покупки в SPAR и подача к столу 31 декабря.">
   <title>Новогодний стол</title>
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="site.css?v=orders">
 </head>
 <body>
   <main class="page">
@@ -20,7 +20,7 @@
       <div class="hero__visual" aria-hidden="true"></div>
     </header>
     <nav class="quick-links" aria-label="Разделы">
-      <a href="#delivery-title">Заказ</a>
+      <a href="#delivery-title">Заказы</a>
       <a href="#shopping-title">SPAR</a>
       <a href="#table-title">Подача</a>
       <a href="#options-title">По желанию</a>
@@ -28,29 +28,59 @@
 
     <section class="section section--delivery" aria-labelledby="delivery-title">
       <div class="section__head">
-        <h2 id="delivery-title">Заказать</h2>
-        <p class="item__detail">Утром проверить слоты на 31 декабря</p>
+        <h2 id="delivery-title">Заказы</h2>
       </div>
-      <div class="delivery">
-        <a class="order" href="https://mybox.ru/kazan/catalog" target="_blank" rel="noopener noreferrer">
-          <span class="media">
-            <span class="photo photo--rolls" aria-hidden="true"></span>
-          </span>
-          <div class="order__copy">
-            <h3>Роллы</h3>
-            <span class="amount">104 шт. за 4 920 ₽</span>
-            <span class="item__detail">"Сотня Плюс", 2.41 кг. Белый соус</span>
-            <span class="item__detail">Самовывоз из ТЦ "Олимп", Зорге, 66</span>
-            <span class="item__detail">К 18:30–19:00. 9 пар палочек</span>
-            <p class="order__vendor">Меню MYBOX</p>
+      <article class="rolls" aria-labelledby="rolls-title">
+        <div class="media rolls__photo">
+          <span class="photo photo--rolls" aria-hidden="true"></span>
+        </div>
+        <div class="rolls__body">
+          <div class="rolls__head">
+            <div>
+              <h3 id="rolls-title">Роллы MYBOX</h3>
+              <p class="item__detail">2 заказа, скидка 1 000 ₽</p>
+            </div>
+            <p class="rolls__total">168 шт. <span>8 150 ₽</span></p>
           </div>
-        </a>
+          <div class="rolls__pickup">
+            <div>
+              <p><strong>Самовывоз обоих заказов</strong> – <time datetime="2026-12-31T17:30:00+03:00">31 декабря к 17:30</time></p>
+              <p class="item__detail">Казань, ТЦ «Олимп», ул. Рихарда Зорге, 66, 1 этаж</p>
+            </div>
+            <a class="rolls__link" href="https://yandex.ru/maps/?text=MYBOX%20Казань%20Рихарда%20Зорге%2066" target="_blank" rel="noopener noreferrer">На карте</a>
+          </div>
+          <div class="rolls__orders" aria-label="Состав заказов">
+            <section class="rolls__order" aria-labelledby="rolls-first">
+              <p class="rolls__status">При проверке – готовится</p>
+              <h4 id="rolls-first">104 шт. <span>5 290 ₽</span></h4>
+              <ul>
+                <li>2 × «Фаназиатский драйв» <span>80 шт.</span></li>
+                <li>1 × «На вечер» <span>24 шт.</span></li>
+              </ul>
+            </section>
+            <section class="rolls__order" aria-labelledby="rolls-second">
+              <p class="rolls__status">При проверке – оплачен</p>
+              <h4 id="rolls-second">64 шт. <span>2 860 ₽</span></h4>
+              <ul>
+                <li>1 × «Фаназиатский драйв» <span>40 шт.</span></li>
+                <li>1 × «На вечер» <span>24 шт.</span></li>
+              </ul>
+            </section>
+          </div>
+          <div class="rolls__footer">
+            <a class="rolls__link rolls__link--primary" href="https://mybox.ru/kazan/catalog" target="_blank" rel="noopener noreferrer">Проверить статус в MYBOX</a>
+            <p class="item__detail">Личный кабинет того аккаунта, с которого оформлен заказ</p>
+          </div>
+          <p class="item__detail rolls__extras">Бесплатно в двух заказах – 15 пар палочек, 9 порций соевого соуса, по 4 порции имбиря и васаби</p>
+        </div>
+      </article>
+      <div class="delivery">
         <a class="order" href="https://dodopizza.ru/kazan/yuliusafuchika155/product/3-piccy-30-sm" target="_blank" rel="noopener noreferrer">
           <span class="media">
             <span class="photo photo--pizza" aria-hidden="true"></span>
           </span>
           <div class="order__copy">
-            <h3>Пицца</h3>
+            <h3>Пицца к заказу</h3>
             <span class="amount">4 × 30 см</span>
             <span class="item__detail">2 пепперони фреш, сырная, чесночный цыплёнок</span>
             <span class="item__detail">Отдельно с кодом SK1799T или комбо за 1 389 ₽ + четвёртая</span>
@@ -59,7 +89,6 @@
           </div>
         </a>
       </div>
-      <p class="hint">Запасной вариант – <a href="https://okinavakazan.ru/product/set-bigset-new">"БигСет" за 6 195 ₽</a>, Мавлютова, 17Е к. 1.</p>
     </section>
 
     <section class="section" aria-labelledby="shopping-title">
