@@ -135,7 +135,7 @@ h2 {
   font-weight: 720;
 }
 
-.group__items, .delivery, .waves, .ideas {
+.group__items, .waves, .ideas {
   display: grid;
   grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
   gap: 9px;
@@ -163,7 +163,6 @@ h2 {
 .item:has(.item__check:checked) { background: #e9efe7; }
 .item:has(.item__check:checked) .photo { opacity: .63; }
 .item:has(.item__check:focus-visible),
-.order:focus-visible,
 .room summary:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
 
 .item__check {
@@ -215,7 +214,6 @@ h2 {
 .photo--juice { --cell: 50% 50%; }
 .photo--water { --cell: 100% 50%; }
 .photo--sparkling { --cell: 0 100%; }
-.photo--pizza { --cell: 100% 100%; }
 .photo--vegetables { --sheet: var(--extras); --cell: 0 0; }
 .photo--greek { background: url("assets/greek-salad.jpg") center / cover no-repeat; }
 .photo--pickles { --sheet: var(--extras); --cell: 50% 0; }
@@ -273,43 +271,42 @@ h2 {
   background: #e7ede3;
 }
 
-.delivery { --columns: 2; margin-top: 9px; }
-
-.rolls {
+.rolls, .pizza {
   border-radius: 11px;
   background: var(--card);
 }
 
-.rolls__body { display: grid; gap: 12px; min-width: 0; padding: 16px; }
+.pizza { margin-top: 9px; }
+.rolls__body, .pizza { display: grid; gap: 12px; min-width: 0; padding: 16px; }
 
-.rolls__head, .rolls__pickup, .rolls__footer {
+.meal-head, .rolls__pickup, .meal-footer {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 8px 12px;
 }
 
-.rolls__head, .rolls__pickup { justify-content: space-between; }
-.rolls h3 { font-size: var(--text-card); }
-.rolls__head .item__detail, .rolls__pickup .item__detail { margin-top: 2px; }
+.meal-head, .rolls__pickup { justify-content: space-between; }
+.meal-head h3 { font-size: var(--text-card); }
+.meal-head .item__detail, .rolls__pickup .item__detail { margin-top: 2px; }
 
-.rolls__total {
+.meal-total {
   color: var(--forest);
   font-size: clamp(1.25rem, 3vw, 1.7rem);
   font-weight: 780;
   line-height: 1.1;
 }
 
-.rolls__total span, .rolls__order h4 span { white-space: nowrap; }
-.rolls__total span { margin-left: .35em; }
+.meal-total span, .rolls__order h4 span { white-space: nowrap; }
+.meal-total span { margin-left: .35em; }
 
-.rolls__sets {
+.menu-photos {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
 }
 
-.rolls__set {
+.menu-photos__item {
   display: block;
   min-width: 0;
   overflow: hidden;
@@ -318,7 +315,7 @@ h2 {
   text-decoration: none;
 }
 
-.rolls__set img {
+.menu-photos__item img {
   display: block;
   width: 100%;
   height: auto;
@@ -327,16 +324,28 @@ h2 {
   background: var(--paper);
 }
 
-.rolls__set-caption {
+.menu-photos__caption {
   display: grid;
   gap: 3px;
   padding: 8px 10px 10px;
 }
 
-.rolls__set-caption strong {
+.menu-photos__caption strong {
   color: var(--forest);
   font-size: var(--text-body);
   line-height: 1.2;
+}
+
+.menu-photos--pizza { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.menu-photos--pizza .menu-photos__item {
+  background: var(--paper);
+  text-align: center;
+}
+.menu-photos--pizza img {
+  width: min(100%, 172px);
+  margin: 6px auto 0;
+  aspect-ratio: 1;
+  object-fit: contain;
 }
 
 .rolls__pickup {
@@ -417,42 +426,17 @@ h2 {
   text-decoration: none;
 }
 
-.rolls__link:focus-visible, .rolls__set:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+.rolls__link:focus-visible, .menu-photos__item:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
 .rolls__extras { padding-top: 8px; border-top: 1px solid var(--line); }
 
 @media (max-width: 490px) {
-  .rolls__body { gap: 9px; padding: 11px; }
+  .rolls__body, .pizza { gap: 9px; padding: 11px; }
   .rolls__orders { grid-template-columns: 1fr; }
   .rolls__pickup { gap: 0 10px; }
 }
 
-.order {
-  display: grid;
-  grid-template-columns: minmax(0, 39%) minmax(0, 1fr);
-  align-items: center;
-  gap: 12px;
-  overflow: hidden;
-  border-radius: 11px;
-  background: var(--card);
-  text-decoration: none;
-}
-
-.order .media { align-self: stretch; width: 100%; min-height: 132px; aspect-ratio: auto; }
-.order__copy { padding: 11px 9px 11px 0; }
-.order h3, .wave h3 { font-size: var(--text-card); line-height: 1.16; }
-.order .amount { display: block; margin-top: 3px; font-size: var(--text-card); }
-.order__vendor {
-  margin-top: 5px;
-  font-size: var(--text-small);
-  font-weight: 720;
-  color: var(--green);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.order .item__detail { display: block; margin-top: 3px; }
-
 @media (hover: hover) {
-  .order:hover, .item:hover { background: #edf2ed; }
+  .item:hover { background: #edf2ed; }
 }
 
 .waves { --columns: 3; }
@@ -525,11 +509,10 @@ h2 {
   .section { margin-top: 23px; }
   .section--delivery { margin-top: 4px; }
   .group--food, .group--drinks, .group--sweets, .ideas { --columns: 2; }
-  .delivery, .waves { --columns: 1; }
+  .waves { --columns: 1; }
   .shopping { gap: 13px; }
   .wave { display: grid; grid-template-columns: 39% minmax(0, 1fr); align-items: center; }
   .wave .media { aspect-ratio: 1.65; }
   .optional, .section--delivery { padding: 10px; }
-  .order .media { min-height: 108px; }
   .idea .media { aspect-ratio: 1.65; }
 }

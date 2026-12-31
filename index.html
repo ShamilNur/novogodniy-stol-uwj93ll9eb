@@ -8,7 +8,7 @@
   <meta property="og:title" content="Новогодний стол на девятерых">
   <meta property="og:description" content="Самовывоз роллов, покупки в SPAR и подача к столу 31 декабря.">
   <title>Новогодний стол</title>
-  <link rel="stylesheet" href="site.css?v=set-photos">
+  <link rel="stylesheet" href="site.css?v=menu-photos">
 </head>
 <body>
   <main class="page">
@@ -32,24 +32,24 @@
       </div>
       <article class="rolls" aria-labelledby="rolls-title">
         <div class="rolls__body">
-          <div class="rolls__head">
+          <div class="meal-head">
             <div>
               <h3 id="rolls-title">Роллы MYBOX</h3>
               <p class="item__detail">2 заказа, скидка 1 000 ₽</p>
             </div>
-            <p class="rolls__total">168 шт. <span>8 150 ₽</span></p>
+            <p class="meal-total">168 шт. <span>8 150 ₽</span></p>
           </div>
-          <div class="rolls__sets" aria-label="Сеты из меню MYBOX">
-            <a class="rolls__set" href="https://mybox.ru/kazan/products/set-fanaziatskij-drajv" target="_blank" rel="noopener noreferrer">
+          <div class="menu-photos" aria-label="Сеты из меню MYBOX">
+            <a class="menu-photos__item" href="https://mybox.ru/kazan/products/set-fanaziatskij-drajv" target="_blank" rel="noopener noreferrer">
               <img src="assets/mybox-fanaziatskiy-drayv.webp" width="745" height="745" alt="" decoding="async">
-              <span class="rolls__set-caption">
+              <span class="menu-photos__caption">
                 <strong>Фаназиатский драйв</strong>
                 <span class="item__detail">3 сета по 40 шт.</span>
               </span>
             </a>
-            <a class="rolls__set" href="https://mybox.ru/kazan/products/set_na_vecher" target="_blank" rel="noopener noreferrer">
+            <a class="menu-photos__item" href="https://mybox.ru/kazan/products/set_na_vecher" target="_blank" rel="noopener noreferrer">
               <img src="assets/mybox-na-vecher.webp" width="745" height="745" alt="" decoding="async">
-              <span class="rolls__set-caption">
+              <span class="menu-photos__caption">
                 <strong>На вечер</strong>
                 <span class="item__detail">2 сета по 24 шт.</span>
               </span>
@@ -88,28 +88,41 @@
               </details>
             </section>
           </div>
-          <div class="rolls__footer">
+          <div class="meal-footer">
             <a class="rolls__link rolls__link--primary" href="https://mybox.ru/kazan/catalog" target="_blank" rel="noopener noreferrer">Проверить статус в MYBOX</a>
             <p class="item__detail">Личный кабинет того аккаунта, с которого оформлен заказ</p>
           </div>
           <p class="item__detail rolls__extras">Бесплатно в двух заказах – 15 пар палочек, 9 порций соевого соуса, по 4 порции имбиря и васаби</p>
         </div>
       </article>
-      <div class="delivery">
-        <a class="order" href="https://dodopizza.ru/kazan/yuliusafuchika155/product/3-piccy-30-sm" target="_blank" rel="noopener noreferrer">
-          <span class="media">
-            <span class="photo photo--pizza" aria-hidden="true"></span>
-          </span>
-          <div class="order__copy">
-            <h3>Пицца к заказу</h3>
-            <span class="amount">4 × 30 см</span>
-            <span class="item__detail">2 пепперони фреш, сырная, чесночный цыплёнок</span>
-            <span class="item__detail">Отдельно с кодом SK1799T или комбо за 1 389 ₽ + четвёртая</span>
-            <span class="item__detail">К 17:30. Пиццерии до 18:00</span>
-            <p class="order__vendor">Комбо "Додо"</p>
+      <article class="pizza" aria-labelledby="pizza-title">
+        <div class="meal-head">
+          <div>
+            <h3 id="pizza-title">Пицца к заказу</h3>
+            <p class="item__detail">Додо Пицца, ТЦ «Олимп» на Зорге, 66</p>
           </div>
-        </a>
-      </div>
+          <p class="meal-total">3 × 30 см <span>1 389 ₽</span></p>
+        </div>
+        <div class="menu-photos menu-photos--pizza" aria-label="Пиццы в комбо">
+          <figure class="menu-photos__item">
+            <img src="assets/dodo-pepperoni-fresh.webp" width="520" height="520" alt="" loading="lazy" decoding="async">
+            <figcaption class="menu-photos__caption"><strong>Пепперони фреш</strong></figcaption>
+          </figure>
+          <figure class="menu-photos__item">
+            <img src="assets/dodo-syrnaya.webp" width="520" height="520" alt="" loading="lazy" decoding="async">
+            <figcaption class="menu-photos__caption"><strong>Сырная</strong></figcaption>
+          </figure>
+          <figure class="menu-photos__item">
+            <img src="assets/dodo-chesnochnyi-cyplenok.webp" width="520" height="520" alt="" loading="lazy" decoding="async">
+            <figcaption class="menu-photos__caption"><strong>Чесночный цыплёнок</strong></figcaption>
+          </figure>
+        </div>
+        <div class="meal-footer">
+          <a class="rolls__link rolls__link--primary" href="https://dodopizza.ru/kazan/product/3-piccy-30-sm" target="_blank" rel="noopener noreferrer">Открыть комбо в Додо</a>
+          <p class="item__detail">Выбрать самовывоз на Зорге, 66 и слот около 17:30. Сегодня работают до 18:00.</p>
+        </div>
+        <p class="item__detail rolls__extras">Если нужна четвёртая – «Аррива!» с чоризо. При заказе пицц по отдельности код <strong>SK1799T</strong> даёт −20% от 1 799 ₽. С комбо скидка по коду не складывается.</p>
+      </article>
     </section>
 
     <section class="section" aria-labelledby="shopping-title">
@@ -228,7 +241,7 @@
           <div class="wave__copy">
             <time class="wave__time" datetime="19:00">19:00</time>
             <h3>Ужин</h3>
-            <p class="wave__details">3 пиццы, роллы, по 500 г салатов, половина нарезок</p>
+            <p class="wave__details">2 пиццы, роллы, по 500 г салатов, половина нарезок</p>
           </div>
         </article>
         <article class="wave">
@@ -248,7 +261,7 @@
           <div class="wave__copy">
             <span class="wave__time">После 00:00</span>
             <h3>Вторая подача</h3>
-            <p class="wave__details">4-я пицца, остальное из холодильника, десерт к чаю</p>
+            <p class="wave__details">3-я пицца, остальное из холодильника, десерт к чаю</p>
           </div>
         </article>
       </div>
