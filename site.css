@@ -128,6 +128,49 @@ h2 {
 .logistics strong { color: var(--forest); font-size: clamp(1.25rem, 2.5vw, 1.8rem); line-height: 1.08; }
 .logistics small { color: var(--muted); font-size: .75rem; }
 
+.guests { margin: 0 0 22px; }
+
+.guest-list {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 8px;
+  margin: 10px 0 0;
+  padding: 12px 8px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  list-style: none;
+}
+
+.guest-list li {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 6px;
+  color: var(--forest);
+  text-align: center;
+  font-size: var(--text-small);
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.guest-list li::before {
+  width: 61px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: url("assets/guests.webp") center var(--avatar, 0%) / 100% 900%;
+  content: "";
+}
+
+.guest-list li:nth-child(2) { --avatar: 12.5%; }
+.guest-list li:nth-child(3) { --avatar: 25%; }
+.guest-list li:nth-child(4) { --avatar: 37.5%; }
+.guest-list li:nth-child(5) { --avatar: 50%; }
+.guest-list li:nth-child(6) { --avatar: 62.5%; }
+.guest-list li:nth-child(7) { --avatar: 75%; }
+.guest-list li:nth-child(8) { --avatar: 87.5%; }
+.guest-list li:nth-child(9) { --avatar: 100%; }
+
 .section--delivery {
   margin-top: 7px;
   padding: 15px;
@@ -221,8 +264,6 @@ h2 {
 
 .rolls__orders { display: grid; align-items: start; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .rolls__order { padding: 10px; border: 1px solid var(--line); border-radius: 8px; }
-
-.rolls__status { color: var(--green); font-size: var(--text-small); font-weight: 680; }
 
 .rolls__order h4 {
   display: flex;
@@ -380,8 +421,28 @@ h2 {
 .spar__personal img { object-fit: contain; mix-blend-mode: multiply; }
 .spar__personal .line-price { margin-left: auto; font-weight: 730; }
 
-.receipt summary { width: fit-content; cursor: pointer; }
-.receipt { display: grid; gap: 4px; color: var(--muted); font-size: var(--text-small); }
+.order-details, .receipt {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: var(--text-small);
+}
+
+.order-details > summary, .receipt > summary {
+  width: fit-content;
+  min-height: 44px;
+  padding-block: 12px;
+  color: var(--green);
+  font-weight: 720;
+  cursor: pointer;
+}
+
+.order-details > summary:focus-visible, .receipt > summary:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.order-details .meal-footer { margin-top: 8px; }
+.receipt p + p { margin-top: 4px; }
 
 .waves { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
 .wave { min-width: 0; overflow: hidden; border-radius: 10px; background: var(--card); }
@@ -412,6 +473,10 @@ h2 {
 .site-total strong { font-size: 1.2rem; }
 .site-total small { font-size: var(--text-small); font-weight: 500; }
 
+@media (max-width: 840px) {
+  .guest-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+}
+
 @media (max-width: 700px) {
   .page { width: calc(100% - 24px); padding: 12px 0 24px; }
   .hero { grid-template-columns: 1fr; border-radius: 12px; }
@@ -422,6 +487,7 @@ h2 {
   .quick-links { justify-content: space-between; gap: 0 8px; }
   .quick-links a { font-size: var(--text-small); }
   .section { margin-top: 22px; }
+  .guests { margin-top: 0; }
   .section--delivery { margin-top: 0; padding: 9px; }
   .products, .product-group:has(#spar-drinks) .products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .waves { grid-template-columns: 1fr; }
