@@ -8,7 +8,7 @@
   <meta property="og:title" content="Новогодний стол на девятерых">
   <meta property="og:description" content="Самовывоз роллов, покупки в SPAR и подача к столу 31 декабря.">
   <title>Новогодний стол</title>
-  <link rel="stylesheet" href="site.css?v=orders">
+  <link rel="stylesheet" href="site.css?v=set-photos">
 </head>
 <body>
   <main class="page">
@@ -31,9 +31,6 @@
         <h2 id="delivery-title">Заказы</h2>
       </div>
       <article class="rolls" aria-labelledby="rolls-title">
-        <div class="media rolls__photo">
-          <span class="photo photo--rolls" aria-hidden="true"></span>
-        </div>
         <div class="rolls__body">
           <div class="rolls__head">
             <div>
@@ -41,6 +38,22 @@
               <p class="item__detail">2 заказа, скидка 1 000 ₽</p>
             </div>
             <p class="rolls__total">168 шт. <span>8 150 ₽</span></p>
+          </div>
+          <div class="rolls__sets" aria-label="Сеты из меню MYBOX">
+            <a class="rolls__set" href="https://mybox.ru/kazan/products/set-fanaziatskij-drajv" target="_blank" rel="noopener noreferrer">
+              <img src="assets/mybox-fanaziatskiy-drayv.webp" width="745" height="745" alt="" decoding="async">
+              <span class="rolls__set-caption">
+                <strong>Фаназиатский драйв</strong>
+                <span class="item__detail">3 сета по 40 шт.</span>
+              </span>
+            </a>
+            <a class="rolls__set" href="https://mybox.ru/kazan/products/set_na_vecher" target="_blank" rel="noopener noreferrer">
+              <img src="assets/mybox-na-vecher.webp" width="745" height="745" alt="" decoding="async">
+              <span class="rolls__set-caption">
+                <strong>На вечер</strong>
+                <span class="item__detail">2 сета по 24 шт.</span>
+              </span>
+            </a>
           </div>
           <div class="rolls__pickup">
             <div>
@@ -51,20 +64,28 @@
           </div>
           <div class="rolls__orders" aria-label="Состав заказов">
             <section class="rolls__order" aria-labelledby="rolls-first">
-              <p class="rolls__status">При проверке – готовится</p>
+              <p class="rolls__status">На скрине – готовится</p>
               <h4 id="rolls-first">104 шт. <span>5 290 ₽</span></h4>
               <ul>
                 <li>2 × «Фаназиатский драйв» <span>80 шт.</span></li>
                 <li>1 × «На вечер» <span>24 шт.</span></li>
               </ul>
+              <details class="rolls__screenshot">
+                <summary>Скрин заказа</summary>
+                <img src="assets/mybox-order-104.webp" width="480" height="1584" alt="Экран заказа MYBOX на 5 290 ₽" loading="lazy" decoding="async">
+              </details>
             </section>
             <section class="rolls__order" aria-labelledby="rolls-second">
-              <p class="rolls__status">При проверке – оплачен</p>
+              <p class="rolls__status">На скрине – готовится</p>
               <h4 id="rolls-second">64 шт. <span>2 860 ₽</span></h4>
               <ul>
                 <li>1 × «Фаназиатский драйв» <span>40 шт.</span></li>
                 <li>1 × «На вечер» <span>24 шт.</span></li>
               </ul>
+              <details class="rolls__screenshot">
+                <summary>Скрин заказа</summary>
+                <img src="assets/mybox-order-64.webp" width="510" height="1770" alt="Экран заказа MYBOX на 2 860 ₽" loading="lazy" decoding="async">
+              </details>
             </section>
           </div>
           <div class="rolls__footer">

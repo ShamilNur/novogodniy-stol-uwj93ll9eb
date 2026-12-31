@@ -215,7 +215,6 @@ h2 {
 .photo--juice { --cell: 50% 50%; }
 .photo--water { --cell: 100% 50%; }
 .photo--sparkling { --cell: 0 100%; }
-.photo--rolls { --cell: 50% 100%; }
 .photo--pizza { --cell: 100% 100%; }
 .photo--vegetables { --sheet: var(--extras); --cell: 0 0; }
 .photo--greek { background: url("assets/greek-salad.jpg") center / cover no-repeat; }
@@ -277,19 +276,10 @@ h2 {
 .delivery { --columns: 2; margin-top: 9px; }
 
 .rolls {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
-  overflow: hidden;
   border-radius: 11px;
   background: var(--card);
 }
 
-.rolls__photo { aspect-ratio: auto; container-type: size; }
-.rolls__photo .photo {
-  inset: 50% auto auto 50%;
-  width: max(100cqw, 100cqh);
-  transform: translate(-50%, -50%);
-}
 .rolls__body { display: grid; gap: 12px; min-width: 0; padding: 16px; }
 
 .rolls__head, .rolls__pickup, .rolls__footer {
@@ -313,6 +303,42 @@ h2 {
 .rolls__total span, .rolls__order h4 span { white-space: nowrap; }
 .rolls__total span { margin-left: .35em; }
 
+.rolls__sets {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.rolls__set {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.rolls__set img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--paper);
+}
+
+.rolls__set-caption {
+  display: grid;
+  gap: 3px;
+  padding: 8px 10px 10px;
+}
+
+.rolls__set-caption strong {
+  color: var(--forest);
+  font-size: var(--text-body);
+  line-height: 1.2;
+}
+
 .rolls__pickup {
   padding: 8px 10px;
   border-radius: 8px;
@@ -320,7 +346,7 @@ h2 {
   font-size: var(--text-body);
 }
 
-.rolls__orders { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.rolls__orders { display: grid; align-items: start; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .rolls__order { padding: 10px; border: 1px solid var(--line); border-radius: 8px; }
 
 .rolls__status { color: var(--green); font-size: var(--text-small); font-weight: 680; }
@@ -345,6 +371,34 @@ h2 {
 }
 .rolls__order li span { white-space: nowrap; }
 
+.rolls__screenshot {
+  margin-top: 8px;
+  border-top: 1px solid var(--line);
+}
+
+.rolls__screenshot summary {
+  min-height: 44px;
+  padding: 13px 0;
+  color: var(--green);
+  cursor: pointer;
+  font-size: var(--text-small);
+  font-weight: 720;
+}
+
+.rolls__screenshot summary:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.rolls__screenshot img {
+  display: block;
+  width: min(100%, 460px);
+  height: auto;
+  margin-inline: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
 .rolls__link {
   display: inline-flex;
   align-items: center;
@@ -363,13 +417,8 @@ h2 {
   text-decoration: none;
 }
 
-.rolls__link:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+.rolls__link:focus-visible, .rolls__set:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
 .rolls__extras { padding-top: 8px; border-top: 1px solid var(--line); }
-
-@media (max-width: 850px) {
-  .rolls { grid-template-columns: minmax(0, 1fr); }
-  .rolls__photo { height: 105px; }
-}
 
 @media (max-width: 490px) {
   .rolls__body { gap: 9px; padding: 11px; }
