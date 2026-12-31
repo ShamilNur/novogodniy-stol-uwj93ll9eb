@@ -379,6 +379,13 @@ h2 {
   font-size: var(--text-small);
 }
 .rolls__order li span { white-space: nowrap; }
+.rolls__order li small { display: block; font-size: inherit; }
+
+.line-price {
+  color: var(--forest);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
 
 .rolls__screenshot {
   margin-top: 8px;
@@ -443,6 +450,8 @@ h2 {
   align-items: start;
   gap: 8px;
 }
+
+.spar__groups li + li { padding-top: 4px; border-top: 1px solid var(--line); }
 
 .spar__personal {
   display: flex;
