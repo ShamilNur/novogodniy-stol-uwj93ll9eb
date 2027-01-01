@@ -384,7 +384,7 @@ h2 {
 
 .product-group:has(#spar-drinks) .products { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 
-.product {
+.products > li {
   display: flex;
   flex-direction: column;
   min-width: 0;
@@ -395,7 +395,7 @@ h2 {
 }
 
 
-.product__image {
+.products img, .product__image--serving {
   display: block;
   width: 100%;
   aspect-ratio: 1.22;
@@ -459,6 +459,20 @@ h2 {
 
 .order-details .meal-footer { margin-top: 8px; }
 .receipt p + p { margin-top: 4px; }
+
+.extra-drinks {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  margin: 0;
+  padding: 10px 8px;
+  border-radius: 9px;
+  background: var(--card);
+  text-align: center;
+  font-size: var(--text-small);
+  list-style: none;
+}
+
 
 .waves { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
 .wave { min-width: 0; overflow: hidden; border-radius: 10px; background: var(--card); }
