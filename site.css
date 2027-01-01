@@ -62,25 +62,6 @@ h1 {
   letter-spacing: -.055em;
 }
 
-.quick-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 27px;
-  margin-top: 6px;
-}
-
-.quick-links a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: var(--green);
-  font-size: var(--text-body);
-  font-weight: 700;
-  text-underline-offset: 3px;
-}
-
-.quick-links a:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
-
 .section { margin-top: 28px; }
 [id] { scroll-margin-top: 16px; }
 
@@ -104,31 +85,6 @@ h2 {
   font-size: var(--text-small);
   line-height: 1.35;
 }
-
-.logistics {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 9px;
-  margin: 6px 0 22px;
-}
-
-.logistics a {
-  display: grid;
-  align-content: start;
-  gap: 3px;
-  padding: 12px 14px;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  background: var(--card);
-  text-decoration: none;
-}
-
-.logistics a:is(:hover, :focus-visible) { border-color: var(--green); }
-.logistics span { font-size: var(--text-small); font-weight: 650; }
-.logistics strong { color: var(--forest); font-size: clamp(1.25rem, 2.5vw, 1.8rem); line-height: 1.08; }
-.logistics small { color: var(--muted); font-size: .75rem; }
-
-.guests { margin: 0 0 22px; }
 
 .guest-list {
   display: flex;
@@ -245,9 +201,12 @@ h2 {
 }
 
 .menu-photos__item {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 8px;
   min-width: 0;
   overflow: hidden;
+  padding: 6px;
   border: 1px solid var(--line);
   border-radius: 8px;
   text-decoration: none;
@@ -255,9 +214,10 @@ h2 {
 
 .menu-photos__item img {
   display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 3;
+  flex: none;
+  width: 68px;
+  height: 62px;
+  border-radius: 5px;
   object-fit: cover;
   background: var(--paper);
 }
@@ -265,7 +225,6 @@ h2 {
 .menu-photos__caption {
   display: grid;
   gap: 3px;
-  padding: 8px 10px 10px;
 }
 
 .menu-photos__caption strong {
@@ -277,12 +236,8 @@ h2 {
 .menu-photos--pizza { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .menu-photos--pizza .menu-photos__item {
   background: var(--paper);
-  text-align: center;
 }
 .menu-photos--pizza img {
-  width: min(100%, 172px);
-  margin: 6px auto 0;
-  aspect-ratio: 1;
   object-fit: contain;
 }
 
@@ -397,44 +352,32 @@ h2 {
   list-style: none;
 }
 
-.product-group:has(#spar-drinks) .products { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.product-group:has(#spar-drinks) .products { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
 .products > li {
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  gap: 8px;
   min-width: 0;
+  min-height: 62px;
   overflow: hidden;
+  padding: 5px 8px;
   border: 1px solid var(--line);
   border-radius: 10px;
   background: var(--card);
 }
 
 
-.products img, .product__image--serving {
+.products img {
   display: block;
-  width: 100%;
-  aspect-ratio: 1.22;
-  padding: 9px;
+  flex: none;
+  width: 52px;
+  height: 52px;
   object-fit: contain;
 }
 
-.product__image--serving {
-  position: relative;
-  background: url("assets/table-sausage-serving.webp") center / cover no-repeat;
-}
-
-.product__image--serving small {
-  position: absolute;
-  right: 6px;
-  bottom: 6px;
-  padding: 3px 6px;
-  border-radius: 4px;
-  color: var(--forest);
-  background: var(--card);
-  font-size: .7rem;
-}
-
-.product__copy { display: grid; gap: 3px; padding: 8px 10px 11px; font-size: var(--text-body); line-height: 1.2; }
+.products strong { font-size: var(--text-small); overflow-wrap: anywhere; }
+.product__copy { display: grid; min-width: 0; gap: 2px; font-size: var(--text-small); line-height: 1.2; }
 .product__copy small { color: var(--muted); font-size: var(--text-small); }
 .product__copy .line-price { margin-top: 2px; font-weight: 730; }
 
@@ -475,23 +418,9 @@ h2 {
 .order-details .meal-footer { margin-top: 8px; }
 .receipt p + p { margin-top: 4px; }
 
-.extra-drinks {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 6px;
-  margin: 0;
-  padding: 10px 8px;
-  border-radius: 9px;
-  background: var(--card);
-  text-align: center;
-  font-size: var(--text-small);
-  list-style: none;
-}
-
-
 .waves { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
-.wave { min-width: 0; overflow: hidden; border-radius: 10px; background: var(--card); }
-.wave .media { aspect-ratio: 2.15; background-color: #efe2cc; background-repeat: no-repeat; }
+.wave { display: flex; align-items: center; min-width: 0; overflow: hidden; border-radius: 10px; background: var(--card); }
+.wave .media { flex: none; width: 68px; height: 68px; background-color: #efe2cc; background-repeat: no-repeat; }
 .wave__room { background: url("assets/table-new-year.webp") center 68% / cover; }
 .wave__toast { background: url("assets/spar-sparkling.webp") center / auto 92%; }
 .wave__late { background: url("assets/dodo-garlic-chicken.webp") center / auto 100%; }
@@ -525,19 +454,16 @@ h2 {
   h1 { font-size: clamp(2.3rem, 9.7vw, 3.6rem); }
   .hero__facts { margin-top: 9px; }
   .hero__visual img { height: auto; }
-  .quick-links { justify-content: space-between; gap: 0 8px; }
-  .quick-links a { font-size: var(--text-small); }
   .section { margin-top: 22px; }
-  .guests { margin-top: 0; }
   .section--delivery { margin-top: 0; padding: 9px; }
   .products, .product-group:has(#spar-drinks) .products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .waves { grid-template-columns: 1fr; }
-  .wave { display: grid; grid-template-columns: 34% minmax(0, 1fr); align-items: center; }
-  .wave .media { aspect-ratio: 1.58; }
 }
 
 @media (max-width: 490px) {
   .rolls__body, .pizza { gap: 9px; padding: 11px; }
   .rolls__orders { grid-template-columns: 1fr; }
   .rolls__pickup { gap: 0 10px; }
+  .menu-photos, .menu-photos--pizza,
+  .products, .product-group:has(#spar-drinks) .products { grid-template-columns: 1fr; }
 }
